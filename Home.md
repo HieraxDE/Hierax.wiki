@@ -1,0 +1,12 @@
+## Libs research
+
+### Compose 
+- https://github.com/n34t0/compose-code-editor
+- https://github.com/MohamedRejeb/Compose-Rich-Editor
+- https://github.com/Qawaz/compose-code-editor
+
+### GTK
+- Compose for GTK https://github.com/compose4gtk/compose-4-gtk#
+- Code editor widget https://gitlab.gnome.org/GNOME/gtksourceview
+- it's docs https://gnome.pages.gitlab.gnome.org/gtksourceview/gtksourceview5/
+- gtk adw hello world kotlin https://github.com/gavr123456789/Kotlin-GTK-Adwaita-example
