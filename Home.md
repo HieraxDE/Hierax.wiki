@@ -10,3 +10,6 @@
 - Code editor widget https://gitlab.gnome.org/GNOME/gtksourceview
 - it's docs https://gnome.pages.gitlab.gnome.org/gtksourceview/gtksourceview5/
 - gtk adw hello world kotlin https://github.com/gavr123456789/Kotlin-GTK-Adwaita-example
+
+### Flutter(bruh)
+- https://github.com/reqable/re-editor
