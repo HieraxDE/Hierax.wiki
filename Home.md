@@ -23,3 +23,7 @@
 
 
 ## UX
+
+## Media 
+- each go to reference is a new bubble https://youtu.be/PsPX0nElJ0k?si=2Km9wom8R19t6s4c
+- the future of programming https://youtu.be/8pTEmbeENF4?list=PLjt1Fa4aHu63zSP0V0ADIMYj7inLACzQA
