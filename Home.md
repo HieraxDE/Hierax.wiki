@@ -5,7 +5,8 @@
 - https://github.com/MohamedRejeb/Compose-Rich-Editor
 - https://github.com/Qawaz/compose-code-editor
 - https://github.com/mikepenz/multiplatform-markdown-renderer (markdown)
-- https://github.com/SnipMeDev/Highlights (syntax highlighting from common languages)
+- syntax highlighting from common languages https://github.com/SnipMeDev/Highlights
+- python editor for android https://github.com/PsiCodes/ktxpy
 
 ### GTK
 - Compose for GTK https://github.com/compose4gtk/compose-4-gtk#
