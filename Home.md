@@ -16,3 +16,6 @@
 
 ### Flutter(bruh)
 - https://github.com/reqable/re-editor
+
+### IntelliJ platform based
+- https://github.com/ice1000/dev-kt
