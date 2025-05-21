@@ -1,13 +1,21 @@
 ## Libs research
 
 ### Compose 
-- https://github.com/n34t0/compose-code-editor
-- https://github.com/MohamedRejeb/Compose-Rich-Editor
-- https://github.com/Qawaz/compose-code-editor
-- https://github.com/mikepenz/multiplatform-markdown-renderer (markdown)
+- markdown renderer https://github.com/mikepenz/multiplatform-markdown-renderer
 - syntax highlighting from common languages https://github.com/SnipMeDev/Highlights
 - python editor for android https://github.com/PsiCodes/ktxpy
 - dialog widgets https://github.com/zahid4kh/deskit
+
+### Code Edit widgets
+- https://github.com/n34t0/compose-code-editor
+- https://github.com/MohamedRejeb/Compose-Rich-Editor
+- https://github.com/Qawaz/compose-code-editor
+
+### Themes
+- https://github.com/kirill-grouchnikov/aurora
+- https://github.com/compose-fluent/compose-fluent-ui
+- https://github.com/JetBrains/jewel/
+
 
 
 ### GTK
