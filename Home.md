@@ -7,6 +7,8 @@
 - https://github.com/mikepenz/multiplatform-markdown-renderer (markdown)
 - syntax highlighting from common languages https://github.com/SnipMeDev/Highlights
 - python editor for android https://github.com/PsiCodes/ktxpy
+- dialog widgets https://github.com/zahid4kh/deskit
+
 
 ### GTK
 - Compose for GTK https://github.com/compose4gtk/compose-4-gtk#
