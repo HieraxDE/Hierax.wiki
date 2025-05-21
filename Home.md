@@ -20,6 +20,7 @@
 #### Others
 - kinda CSD https://github.com/kirill-grouchnikov/aurora/blob/icicle/docs/window/TitlePane.md#aurora-integrated
 - this app has a flatpak release https://github.com/AChep/keyguard-app
+- single real compose desktop app
 
 ### GTK
 - Compose for GTK https://github.com/compose4gtk/compose-4-gtk#
