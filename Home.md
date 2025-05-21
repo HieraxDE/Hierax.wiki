@@ -7,6 +7,7 @@
 - dialog widgets https://github.com/zahid4kh/deskit
 
 #### Code Edit widgets
+- https://github.com/SnipMeDev/KodeView
 - https://github.com/n34t0/compose-code-editor
 - https://github.com/MohamedRejeb/Compose-Rich-Editor
 - https://github.com/Qawaz/compose-code-editor
