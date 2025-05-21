@@ -6,17 +6,20 @@
 - python editor for android https://github.com/PsiCodes/ktxpy
 - dialog widgets https://github.com/zahid4kh/deskit
 
-### Code Edit widgets
+#### Code Edit widgets
 - https://github.com/n34t0/compose-code-editor
 - https://github.com/MohamedRejeb/Compose-Rich-Editor
 - https://github.com/Qawaz/compose-code-editor
 
-### Themes
+#### Themes
 - https://github.com/kirill-grouchnikov/aurora
 - https://github.com/compose-fluent/compose-fluent-ui
 - https://github.com/JetBrains/jewel/
+- window styles https://github.com/MayakaApps/ComposeWindowStyler
 
-
+#### Others
+- kinda CSD https://github.com/kirill-grouchnikov/aurora/blob/icicle/docs/window/TitlePane.md#aurora-integrated
+- this app has a flatpak release https://github.com/AChep/keyguard-app
 
 ### GTK
 - Compose for GTK https://github.com/compose4gtk/compose-4-gtk#
