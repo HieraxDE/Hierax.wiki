@@ -42,6 +42,7 @@
 Imagine we have a plugin system, and plugin API allows to add new tiles to the home page:  
 ![image](https://github.com/user-attachments/assets/784f10f7-c738-4985-98b4-0088c35cbb10)  
 So IDE is not just a code editor but a platform for different apps, kiiinda like Smalltalk!  
+And ofc you can edit these apps inside the IDE.  
 https://gtoolkit.com/  
 https://pharo.org/  
 Or eclipse rich platform: https://wiki.eclipse.org/Rich_Client_Platform/  
