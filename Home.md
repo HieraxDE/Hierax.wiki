@@ -3,8 +3,7 @@
 ### Compose 
 - markdown renderer https://github.com/mikepenz/multiplatform-markdown-renderer
 - syntax highlighting from common languages https://github.com/SnipMeDev/Highlights
-- python editor for android https://github.com/PsiCodes/ktxpy
-- dialog widgets https://github.com/zahid4kh/deskit
+- file chooser dialog widgets https://github.com/zahid4kh/deskit
 
 #### Code Edit widgets
 - https://github.com/SnipMeDev/KodeView
@@ -38,7 +37,7 @@
 
 
 ## UX
-
+### Some crazy idea:  
 Imagine we have a plugin system, and plugin API allows to add new tiles to the home page:  
 ![image](https://github.com/user-attachments/assets/784f10f7-c738-4985-98b4-0088c35cbb10)  
 So IDE is not just a code editor but a platform for different apps, kiiinda like Smalltalk!  
